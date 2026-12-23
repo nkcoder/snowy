@@ -367,13 +367,13 @@ describe('ResultsTable', () => {
     const handle = document.querySelectorAll('.cursor-col-resize')[0] as HTMLElement;
     const line = handle.firstElementChild as HTMLElement;
     // Idle: transparent line
-    expect(line.style.background).toBe('transparent');
+    expect(line.style.backgroundColor).toBe('transparent');
     // Hover: accent line
     fireEvent.mouseEnter(handle);
     expect(line.style.background).toBe(T.accent);
     // Leave: transparent again
     fireEvent.mouseLeave(handle);
-    expect(line.style.background).toBe('transparent');
+    expect(line.style.backgroundColor).toBe('transparent');
   });
 
   it('renders row numbers in first column', () => {

@@ -583,13 +583,13 @@ describe('Sidebar — saved queries', () => {
     const other = screen.getByTestId('query-row-a.sql');
     expect(selected.style.background).toBe('var(--t-selected)');
     expect(selected).toHaveStyle({ fontWeight: '600' });
-    expect(other.style.background).toBe('transparent');
+    expect(other.style.backgroundColor).toBe('transparent');
   });
 
   it('highlights no row when no saved query is open', async () => {
     renderSidebar({ savedQueries: [{ filename: 'a.sql' }], activeQueryFilename: null });
     await userEvent.click(screen.getByTestId('folder-queries'));
-    expect(screen.getByTestId('query-row-a.sql').style.background).toBe('transparent');
+    expect(screen.getByTestId('query-row-a.sql').style.backgroundColor).toBe('transparent');
   });
 
   it('shows query count badge on folder', async () => {
